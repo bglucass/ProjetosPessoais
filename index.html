@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Marvel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <figure><img src="fotos/Marvel_Logo.svg.png" alt="logo da marvel"></figure>
+        <h1>Qual destes seria seu personagem no mundo Marvel!</h1>
+        <p>Responda as 10 perguntas e descubra com quem você mais se parece!</p>
+    </header>
+    <hr>
+    <form id="quizForm">
+        <h2>Pergunta 01: Em um dia de folga, você prefere:</h2>
+        <input type="radio" name="pergunta1" value="ironman"> Focar em um projeto particular<br>
+        <input type="radio" name="pergunta1" value="doctor"> Ler um livro de magia<br>
+        <input type="radio" name="pergunta1" value="capitao"> Fazer uma caminhada ou corrida no parque<br>
+
+        <h2>Pergunta 02: Ao aparecer um problema, como você costuma agir:</h2>
+        <input type="radio" name="pergunta2" value="capitao"> Enfrento de frente o problema<br>
+        <input type="radio" name="pergunta2" value="ironman"> Penso na solução mais inteligente<br>
+        <input type="radio" name="pergunta2" value="doctor"> Chamo por meus amigos mágicos<br>
+
+        <h2>Pergunta 03: Em um combate hipotético, qual destes você escolheria:</h2>
+        <input type="radio" name="pergunta3" value="ironman"> Armas tecnológicas<br>
+        <input type="radio" name="pergunta3" value="capitao"> Um escudo do metal mais duro da Terra<br>
+        <input type="radio" name="pergunta3" value="doctor"> Utilizaria magia<br>
+
+        <h2>Pergunta 04: Em uma viagem, é essencial:</h2>
+        <input type="radio" name="pergunta4" value="ironman"> Seu assistente virtual<br>
+        <input type="radio" name="pergunta4" value="doctor"> Seu livro de mágicas<br>
+        <input type="radio" name="pergunta4" value="capitao"> Seu traje de supersoldado<br>
+
+        <h2>Pergunta 05: Você tem o dever de proteger o mundo, como faria isso:</h2>
+        <input type="radio" name="pergunta5" value="ironman"> Com uma armadura ao seu redor<br>
+        <input type="radio" name="pergunta5" value="capitao"> Com soldados<br>
+        <input type="radio" name="pergunta5" value="doctor"> Com sua magia e ajuda de amigos magos<br>
+
+        <h2>Pergunta 06: Qual destes você escolheria como "escritório":</h2>
+        <input type="radio" name="pergunta6" value="ironman"> Uma torre gigante com seu nome<br>
+        <input type="radio" name="pergunta6" value="capitao"> Um cubo de gelo gigante<br>
+        <input type="radio" name="pergunta6" value="doctor"> Uma casa enorme e sombria<br>
+
+        <h2>Pergunta 07: Se pudesse ser capaz de criar coisas, criaria:</h2>
+        <input type="radio" name="pergunta7" value="doctor"> Um portal mágico<br>
+        <input type="radio" name="pergunta7" value="ironman"> Uma armadura tecnológica<br>
+        <input type="radio" name="pergunta7" value="capitao"> Um soro capaz de dar habilidades físicas<br>
+
+        <h2>Pergunta 08: Você prefere:</h2>
+        <input type="radio" name="pergunta8" value="doctor"> Ser o rei mago<br>
+        <input type="radio" name="pergunta8" value="ironman"> Ser um gênio, playboy e bilionário<br>
+        <input type="radio" name="pergunta8" value="capitao"> Ser um cara tranquilo<br>
+
+        <h2>Pergunta 09: Gostaria que seus poderes viessem de qual fonte:</h2>
+        <input type="radio" name="pergunta9" value="capitao"> Um frasco de vidro<br>
+        <input type="radio" name="pergunta9" value="ironman"> Da sua genialidade<br>
+        <input type="radio" name="pergunta9" value="doctor"> De sua mestre anciã<br>
+
+        <h2>Pergunta 10: Se tivesse uma cerca em seu caminho, você faria:</h2>
+        <input type="radio" name="pergunta10" value="ironman"> Cortava a cerca<br>
+        <input type="radio" name="pergunta10" value="capitao"> Deitava nela deixando os outros passarem<br>
+        <input type="radio" name="pergunta10" value="doctor"> Faria um portal para o outro lado<br>
+
+        <br>
+        <button type="button" id="finalizarBtn">Finalizar</button>
+    </form>
+
+    <div id="resultado" class="hidden">
+        <h2>Seu personagem é:</h2>
+        <img id="personagemImg" src="" alt="">
+        <h3 id="personagemNome"></h3>
+        <p id="personagemJargao"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
