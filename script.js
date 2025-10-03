@@ -14,13 +14,13 @@ const personagemJargao = document.getElementById("personagemJargao");
         pontos[resp.value]++;
     });
 
-    // verifica qual personagem teve mais pontos
+    // verifica qual personagem teve mais ponto
     let vencedor = Object.keys(pontos).reduce((a, b) =>
         pontos[a] > pontos[b] ? a : b
     );
 
-    // define os resultados
-    let personagem = {
+
+    const personagem = {
         ironman: {
             nome: "Homem de Ferro",
             jargao: "Gênio, Playboy, Bilionário e Filantropo.",
